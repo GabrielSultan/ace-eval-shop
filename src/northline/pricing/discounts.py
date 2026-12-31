@@ -8,7 +8,7 @@ from northline.money import money
 
 TIER_RATES = {
     "standard": Decimal("0.00"),
-    "silver": Decimal("0.05"),
+    "silver": Decimal("0.00"),
     "gold": Decimal("0.10"),
 }
 
