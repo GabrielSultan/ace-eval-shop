@@ -40,7 +40,7 @@ class CatalogService:
             raise ValidationError("Search query is empty")
         hits: list[Product] = []
         for product in self._repository.list_all():
-            haystack = f"{product.sku} {product.name}".lower()
+            haystack = product.sku.lower()
             if needle in haystack:
                 hits.append(product)
         return hits
