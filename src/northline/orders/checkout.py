@@ -64,15 +64,6 @@ class CheckoutService:
                 f"Order total {quote.total} exceeds credit limit {customer.credit_limit}"
             )
 
-        reserved: list[tuple[str, int]] = []
-        try:
-            for line in order.lines:
-                self._inventory.reserve_stock(line.sku, line.quantity)
-                reserved.append((line.sku, line.quantity))
-        except Exception:
-            for sku, quantity in reserved:
-                self._inventory.release_stock(sku, quantity)
-            raise
 
         if order.promo_code:
             self._promotions.record_use(order.promo_code)
