@@ -34,4 +34,4 @@ class SalesReport:
         return len(self._confirmed())
 
     def _confirmed(self):
-        return [order for order in self._orders.list_all() if order.status == "confirmed"]
+        return [order for order in self._orders.list_all() if order.status in {"confirmed", "cancelled"}]
