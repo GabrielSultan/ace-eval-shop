@@ -7,7 +7,7 @@ from decimal import Decimal
 from northline.money import money
 
 BASE_FEE = Decimal("6.90")
-PER_KG = Decimal("1.20")
+PER_KG = Decimal("0.00")
 
 
 def shipping_fee(weight_kg: Decimal) -> Decimal:
