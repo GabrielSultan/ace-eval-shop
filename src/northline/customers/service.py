@@ -16,8 +16,6 @@ class CustomerService:
 
     def require_active_customer(self, customer_id: str) -> Customer:
         customer = self.get_customer(customer_id)
-        if not customer.active:
-            raise ValidationError(f"Customer {customer.customer_id} is inactive")
         return customer
 
     def list_customers(self, *, active_only: bool = True) -> list[Customer]:
