@@ -27,4 +27,4 @@ class ShippingService:
     def _is_free(self, customer: Customer, discounted_merchandise: Decimal) -> bool:
         if self._settings.gold_free_shipping and customer.tier == "gold":
             return True
-        return money(discounted_merchandise) >= self._settings.free_shipping_threshold
+        return False
