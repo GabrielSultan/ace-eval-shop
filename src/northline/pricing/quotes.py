@@ -54,7 +54,7 @@ def quote_order(
 
     discounted = money(after_tier - promo_discount)
     taxable_base = _taxable_base(lines, tier_rate, promotion, promo_discount)
-    tax = tax_amount(taxable_base, customer.tax_region)
+    tax = tax_amount(merchandise, customer.tax_region)
     weight = sum((line.weight_kg * line.quantity for line in lines), Decimal("0"))
     ship = shipping.quote_shipping(weight, customer, discounted)
     total = money(discounted + tax + ship)
