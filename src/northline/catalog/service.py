@@ -16,8 +16,6 @@ class CatalogService:
 
     def require_active_product(self, sku: str) -> Product:
         product = self.get_product(sku)
-        if not product.active:
-            raise ValidationError(f"Product {product.sku} is inactive")
         return product
 
     def list_products(
