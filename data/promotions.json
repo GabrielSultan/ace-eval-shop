@@ -1,0 +1,46 @@
+[
+  {
+    "code": "SPRING10",
+    "kind": "percent",
+    "amount": "10.00",
+    "min_subtotal": "40.00",
+    "expires_on": "2026-06-30",
+    "categories": [],
+    "max_uses": null,
+    "uses": 0,
+    "active": true
+  },
+  {
+    "code": "TEA5",
+    "kind": "fixed",
+    "amount": "5.00",
+    "min_subtotal": "20.00",
+    "expires_on": "2026-12-31",
+    "categories": ["tea"],
+    "max_uses": null,
+    "uses": 0,
+    "active": true
+  },
+  {
+    "code": "OLDDEAL",
+    "kind": "percent",
+    "amount": "15.00",
+    "min_subtotal": "10.00",
+    "expires_on": "2026-01-31",
+    "categories": [],
+    "max_uses": null,
+    "uses": 0,
+    "active": true
+  },
+  {
+    "code": "ONCE",
+    "kind": "percent",
+    "amount": "20.00",
+    "min_subtotal": "15.00",
+    "expires_on": "2026-12-31",
+    "categories": [],
+    "max_uses": 1,
+    "uses": 0,
+    "active": true
+  }
+]

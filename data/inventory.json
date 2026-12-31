@@ -1,0 +1,11 @@
+[
+  {"sku": "TEA-EARL", "on_hand": 40, "reserved": 0},
+  {"sku": "TEA-MINT", "on_hand": 25, "reserved": 0},
+  {"sku": "TEA-OLD", "on_hand": 3, "reserved": 0},
+  {"sku": "MUG-STONE", "on_hand": 18, "reserved": 0},
+  {"sku": "PLT-SAND", "on_hand": 12, "reserved": 0},
+  {"sku": "OIL-OLIVE", "on_hand": 30, "reserved": 0},
+  {"sku": "HNY-WILD", "on_hand": 16, "reserved": 0},
+  {"sku": "SOAP-LAV", "on_hand": 2, "reserved": 0},
+  {"sku": "BAG-TOTE", "on_hand": 50, "reserved": 0}
+]

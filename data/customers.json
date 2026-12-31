@@ -1,0 +1,42 @@
+[
+  {
+    "customer_id": "C100",
+    "name": "Atelier Nord",
+    "tier": "standard",
+    "tax_region": "FR",
+    "credit_limit": "500.00",
+    "active": true
+  },
+  {
+    "customer_id": "C200",
+    "name": "Maison Belle",
+    "tier": "silver",
+    "tax_region": "BE",
+    "credit_limit": "800.00",
+    "active": true
+  },
+  {
+    "customer_id": "C300",
+    "name": "Gold Leaf SARL",
+    "tier": "gold",
+    "tax_region": "DE",
+    "credit_limit": "2000.00",
+    "active": true
+  },
+  {
+    "customer_id": "C400",
+    "name": "Closed Counter",
+    "tier": "standard",
+    "tax_region": "FR",
+    "credit_limit": "100.00",
+    "active": false
+  },
+  {
+    "customer_id": "C500",
+    "name": "Tiny Shelf",
+    "tier": "standard",
+    "tax_region": "FR",
+    "credit_limit": "20.00",
+    "active": true
+  }
+]

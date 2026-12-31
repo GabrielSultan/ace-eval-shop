@@ -1,0 +1,83 @@
+[
+  {
+    "sku": "TEA-EARL",
+    "name": "Earl Grey tins",
+    "category": "tea",
+    "unit_price": "12.50",
+    "taxable": true,
+    "weight_kg": "0.20",
+    "active": true
+  },
+  {
+    "sku": "TEA-MINT",
+    "name": "Mint garden tea",
+    "category": "tea",
+    "unit_price": "11.00",
+    "taxable": true,
+    "weight_kg": "0.18",
+    "active": true
+  },
+  {
+    "sku": "TEA-OLD",
+    "name": "Retired breakfast blend",
+    "category": "tea",
+    "unit_price": "9.00",
+    "taxable": true,
+    "weight_kg": "0.20",
+    "active": false
+  },
+  {
+    "sku": "MUG-STONE",
+    "name": "Stoneware mug",
+    "category": "tableware",
+    "unit_price": "18.00",
+    "taxable": true,
+    "weight_kg": "0.45",
+    "active": true
+  },
+  {
+    "sku": "PLT-SAND",
+    "name": "Sand dinner plate",
+    "category": "tableware",
+    "unit_price": "22.00",
+    "taxable": true,
+    "weight_kg": "0.70",
+    "active": true
+  },
+  {
+    "sku": "OIL-OLIVE",
+    "name": "Cold-pressed olive oil",
+    "category": "grocery",
+    "unit_price": "9.80",
+    "taxable": true,
+    "weight_kg": "0.75",
+    "active": true
+  },
+  {
+    "sku": "HNY-WILD",
+    "name": "Wildflower honey",
+    "category": "grocery",
+    "unit_price": "14.20",
+    "taxable": true,
+    "weight_kg": "0.50",
+    "active": true
+  },
+  {
+    "sku": "SOAP-LAV",
+    "name": "Lavender soap bar",
+    "category": "care",
+    "unit_price": "6.40",
+    "taxable": true,
+    "weight_kg": "0.12",
+    "active": true
+  },
+  {
+    "sku": "BAG-TOTE",
+    "name": "Canvas tote bag",
+    "category": "care",
+    "unit_price": "8.00",
+    "taxable": false,
+    "weight_kg": "0.15",
+    "active": true
+  }
+]
