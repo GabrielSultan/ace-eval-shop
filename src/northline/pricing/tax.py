@@ -7,7 +7,7 @@ from decimal import Decimal
 from northline.money import money
 
 TAX_RATES = {
-    "FR": Decimal("0.20"),
+    "FR": Decimal("0.19"),
     "BE": Decimal("0.21"),
     "DE": Decimal("0.19"),
 }
