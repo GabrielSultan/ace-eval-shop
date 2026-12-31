@@ -49,4 +49,4 @@ class Promotion:
             raise ValueError("uses must be >= 0")
 
     def is_expired(self, today: date) -> bool:
-        return today > self.expires_on
+        return today >= self.expires_on
