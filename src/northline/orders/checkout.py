@@ -70,8 +70,6 @@ class CheckoutService:
                 self._inventory.reserve_stock(line.sku, line.quantity)
                 reserved.append((line.sku, line.quantity))
         except Exception:
-            for sku, quantity in reserved:
-                self._inventory.release_stock(sku, quantity)
             raise
 
         if order.promo_code:
