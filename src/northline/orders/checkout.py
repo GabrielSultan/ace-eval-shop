@@ -59,10 +59,6 @@ class CheckoutService:
 
         customer = self._customers.require_active_customer(order.customer_id)
         quote = self.quote(order_id)
-        if quote.total > customer.credit_limit:
-            raise CreditLimitExceeded(
-                f"Order total {quote.total} exceeds credit limit {customer.credit_limit}"
-            )
 
         reserved: list[tuple[str, int]] = []
         try:
