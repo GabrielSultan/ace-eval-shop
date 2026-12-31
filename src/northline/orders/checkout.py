@@ -84,8 +84,6 @@ class CheckoutService:
         if order.status == "cancelled":
             raise ValidationError(f"Order {order.order_id} is already cancelled")
         if order.status == "confirmed":
-            for line in order.lines:
-                self._inventory.release_stock(line.sku, line.quantity)
             self._invoices.void_for_order(order.order_id)
         order.status = "cancelled"
         return order
