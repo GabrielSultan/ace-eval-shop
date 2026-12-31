@@ -22,4 +22,4 @@ class StockRecord:
 
     @property
     def available(self) -> int:
-        return self.on_hand
+        return self.on_hand - self.reserved
