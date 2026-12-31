@@ -76,7 +76,7 @@ def _dispatch(app: Any, args: argparse.Namespace) -> dict[str, Any]:
         payload: dict[str, Any] = {
             "ok": True,
             "order_id": order.order_id,
-            "total": str(quote.total),
+            "total": str(quote.merchandise_subtotal),
             "tax": str(quote.tax),
             "shipping": str(quote.shipping),
             "promo_discount": str(quote.promo_discount),
