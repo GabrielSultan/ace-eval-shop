@@ -31,8 +31,6 @@ class PromotionService:
             raise PromotionError(f"Promotion {promotion.code} is inactive")
         if promotion.is_expired(today):
             raise PromotionError(f"Promotion {promotion.code} expired on {promotion.expires_on.isoformat()}")
-        if promotion.max_uses is not None and promotion.uses >= promotion.max_uses:
-            raise PromotionError(f"Promotion {promotion.code} has no remaining uses")
         if money(merchandise_after_tier) < promotion.min_subtotal:
             raise PromotionError(
                 f"Promotion {promotion.code} requires a subtotal of {promotion.min_subtotal}"
