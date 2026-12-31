@@ -38,8 +38,4 @@ class Order:
             self.promo_code = normalize_code(self.promo_code)
 
     def line_for(self, sku: str) -> OrderLine | None:
-        key = normalize_sku(sku)
-        for line in self.lines:
-            if line.sku == key:
-                return line
         return None
