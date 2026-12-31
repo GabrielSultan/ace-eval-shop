@@ -85,7 +85,7 @@ def _build_lines(order: Order, catalog: CatalogService) -> tuple[QuoteLine, ...]
                 quantity=item.quantity,
                 unit_price=product.unit_price,
                 subtotal=subtotal,
-                taxable=product.taxable,
+                taxable=True,
                 weight_kg=product.weight_kg,
             )
         )
