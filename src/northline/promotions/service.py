@@ -47,8 +47,6 @@ class PromotionService:
     ) -> Decimal:
         total = ZERO
         for line in lines:
-            if promotion.categories and line.category not in promotion.categories:
-                continue
             total += line_amount_after_tier(line.subtotal, tier_rate)
         return money(total)
 
