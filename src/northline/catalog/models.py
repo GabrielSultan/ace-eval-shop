@@ -9,7 +9,7 @@ from northline.money import money
 
 
 def normalize_sku(sku: str) -> str:
-    value = sku.strip().upper()
+    value = sku.strip()
     if not value:
         raise ValueError("SKU is empty")
     return value
